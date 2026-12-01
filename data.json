@@ -34,7 +34,7 @@
   },
   {
    "Setting": "Status Note",
-   "Value": "Framing and plumbing rough-in are complete. HVAC starts December 7 and siding material arrives December 14. Water service is waiting on approval of the submitted application, and the Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. Window and door openings are framed out, and glass delivery is confirmed for install on December 1."
+   "Value": "Framing and plumbing rough-in are complete. HVAC starts December 7 and siding material arrives December 14. Water service is waiting on approval of the submitted application, and the Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. All windows and doors were installed on December 1. Finishing the electrical service is waiting on Delmarva's approval of the building load."
   },
   {
    "Setting": "Overall Progress",
@@ -78,8 +78,8 @@
    "Phase": "Windows & doors",
    "Start": "11/23/2026",
    "Finish": "12/1/2026",
-   "Status": "Active",
-   "Notes": "Openings framed out Nov 23; glass delivery confirmed, install Dec 1"
+   "Status": "Complete",
+   "Notes": "All windows and doors installed Dec 1"
   },
   {
    "Phase": "HVAC",
@@ -166,9 +166,9 @@
    "Status": "Complete"
   },
   {
-   "Milestone": "Window and door glass installed",
+   "Milestone": "All windows and doors installed",
    "Date": "12/1/2026",
-   "Status": "Scheduled"
+   "Status": "Complete"
   },
   {
    "Milestone": "HVAC complete",
@@ -211,6 +211,26 @@
  ],
  "Photos": [
   {
+   "Date": "12/1/2026",
+   "Caption": "New windows installed along the front wall",
+   "File": "photos/2026-12-01-windows-front-wall.jpg"
+  },
+  {
+   "Date": "12/1/2026",
+   "Caption": "Windows installed in the dining area",
+   "File": "photos/2026-12-01-windows-side-wall.jpg"
+  },
+  {
+   "Date": "12/1/2026",
+   "Caption": "Window installed, interior view",
+   "File": "photos/2026-12-01-window-interior.jpg"
+  },
+  {
+   "Date": "12/1/2026",
+   "Caption": "New steel double door installed",
+   "File": "photos/2026-12-01-rear-double-door.jpg"
+  },
+  {
    "Date": "11/25/2026",
    "Caption": "New dark-bronze storefront double doors installed in the front wall",
    "File": "photos/2026-11-25-storefront-doors-exterior.jpg"
@@ -237,6 +257,10 @@
   }
  ],
  "Updates": [
+  {
+   "Date": "12/1/2026",
+   "Update": "All windows and all doors are installed. See Site photos."
+  },
   {
    "Date": "12/1/2026",
    "Update": "Finishing the electrical service is waiting on Delmarva to approve the building's electrical load (amps), WO #20537584. Delmarva's engineer, Scott Smith, is coordinating with Brian Malloy of McHugh Engineering."
