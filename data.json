@@ -42,7 +42,7 @@
   },
   {
    "Setting": "Last Updated",
-   "Value": "11/25/2026"
+   "Value": "12/1/2026"
   }
  ],
  "Schedule": [
@@ -100,7 +100,7 @@
    "Start": "",
    "Finish": "",
    "Status": "In progress (60%)",
-   "Notes": "About 60% complete"
+   "Notes": "About 60% complete. Finishing the electrical service is waiting on Delmarva approving the building load (WO #20537584)."
   },
   {
    "Phase": "Sprinkler & fire alarm",
@@ -188,6 +188,13 @@
  ],
  "Owner Actions": [
   {
+   "Item": "Delmarva approval of building electrical load (amps)",
+   "Needed From": "Delmarva Power, Scott Smith (engineer)",
+   "Due": "",
+   "Status": "Waiting on approval",
+   "Notes": "Delmarva WO #20537584. Scott Smith is coordinating with Brian Malloy of McHugh Engineering. This holds up finishing the electrical service."
+  },
+  {
    "Item": "Water service application approval",
    "Needed From": "Louis Comacho",
    "Due": "",
@@ -230,6 +237,10 @@
   }
  ],
  "Updates": [
+  {
+   "Date": "12/1/2026",
+   "Update": "Finishing the electrical service is waiting on Delmarva to approve the building's electrical load (amps), WO #20537584. Delmarva's engineer, Scott Smith, is coordinating with Brian Malloy of McHugh Engineering."
+  },
   {
    "Date": "11/25/2026",
    "Update": "The new storefront double doors are installed, with panic hardware. See Site photos."
@@ -341,6 +352,14 @@
   {
    "Name": "ProWorks",
    "Role": "Water service"
+  },
+  {
+   "Name": "Scott Smith, Delmarva Power",
+   "Role": "Utility engineer (electrical load approval)"
+  },
+  {
+   "Name": "Brian Malloy, McHugh Engineering",
+   "Role": "Engineer"
   },
   {
    "Name": "Allegiant Fire Protection",
