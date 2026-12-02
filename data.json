@@ -34,7 +34,7 @@
   },
   {
    "Setting": "Status Note",
-   "Value": "Framing and plumbing rough-in are complete. HVAC starts December 7 and siding material arrives December 14. Water service is waiting on approval of the submitted application, and the Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. All windows and doors were installed on December 1. Finishing the electrical service is waiting on Delmarva's approval of the building load."
+   "Value": "Framing and plumbing rough-in are complete. HVAC starts December 7 and siding material arrives December 14. Water service is waiting on City approval of revised plans and a road-cut permit, and the Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. All windows and doors were installed on December 1. Finishing the electrical service is waiting on Delmarva's approval of the building load."
   },
   {
    "Setting": "Overall Progress",
@@ -42,7 +42,7 @@
   },
   {
    "Setting": "Last Updated",
-   "Value": "12/1/2026"
+   "Value": "12/2/2026"
   }
  ],
  "Schedule": [
@@ -71,8 +71,8 @@
    "Phase": "Water service connection",
    "Start": "",
    "Finish": "",
-   "Status": "Waiting on approval",
-   "Notes": "Plumber ready; application submitted"
+   "Status": "Waiting on approvals",
+   "Notes": "Revised plans to City, then City approval, then road-cut permit (about 2 weeks), then install about 5 to 10 working days later"
   },
   {
    "Phase": "Windows & doors",
@@ -156,7 +156,7 @@
    "Status": "Complete"
   },
   {
-   "Milestone": "Water service approval",
+   "Milestone": "Water service plans approved by City",
    "Date": "",
    "Status": "Waiting on approval"
   },
@@ -195,11 +195,18 @@
    "Notes": "Delmarva WO #20537584. Scott Smith is coordinating with Brian Malloy of McHugh Engineering. This holds up finishing the electrical service."
   },
   {
-   "Item": "Water service application approval",
-   "Needed From": "Louis Comacho",
+   "Item": "City approval of revised water service plans",
+   "Needed From": "City of Wilmington Water Division",
    "Due": "",
    "Status": "Waiting on approval",
-   "Notes": "Application submitted. The plumber is ready to install the water service. This approval also holds up the sprinkler system."
+   "Notes": "Architectural Alliance is revising the plans per the City's Dec 1 comments (curb stop moves from the 4-inch fire line to the 1 1/2-inch domestic line) and will resubmit. This also holds up the sprinkler system."
+  },
+  {
+   "Item": "Road Cut permit (RCMP)",
+   "Needed From": "ProWorks / City of Wilmington",
+   "Due": "",
+   "Status": "Not yet submitted",
+   "Notes": "ProWorks submits after the revised plans are approved. City review takes about 2 weeks."
   },
   {
    "Item": "Kitchen equipment date and details",
@@ -257,6 +264,10 @@
   }
  ],
  "Updates": [
+  {
+   "Date": "12/2/2026",
+   "Update": "The City of Wilmington Water Division returned plan comments on December 1. Architectural Alliance is revising the water service plans and will resubmit them to the City. Once the plans are approved, ProWorks will apply for the road-cut permit (about 2 weeks for City review) and schedule the water service installation. Right now the job is waiting on these approvals."
+  },
   {
    "Date": "12/1/2026",
    "Update": "All windows and all doors are installed. See Site photos."
@@ -362,7 +373,7 @@
    "Role": "Windows & doors"
   },
   {
-   "Name": "Calhum Mechanical",
+   "Name": "Calhoun Mechanical",
    "Role": "Plumbing"
   },
   {
