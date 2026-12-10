@@ -34,7 +34,7 @@
   },
   {
    "Setting": "Status Note",
-   "Value": "Framing and plumbing rough-in are complete. HVAC starts December 7 and siding material arrives December 14. Water service is waiting on City approval of revised plans and a road-cut permit, and the Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. All windows and doors were installed on December 1. The building electrical load was approved with Delmarva on December 10; finishing the electrical service now waits on the load design plan from McHugh Engineering, then Delmarva design and scheduling (about February)."
+   "Value": "Framing and plumbing rough-in are complete. HVAC starts the week of December 14 and siding material arrives December 14. Water service is waiting on City approval of revised plans and a road-cut permit, and the Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. All windows and doors were installed on December 1. The building electrical load was approved with Delmarva on December 10; finishing the electrical service now waits on the load design plan from McHugh Engineering, then Delmarva design and scheduling (about February)."
   },
   {
    "Setting": "Overall Progress",
@@ -83,10 +83,10 @@
   },
   {
    "Phase": "HVAC",
-   "Start": "12/7/2026",
-   "Finish": "12/11/2026",
+   "Start": "12/14/2026",
+   "Finish": "12/18/2026",
    "Status": "Scheduled",
-   "Notes": ""
+   "Notes": "Starts the week of Dec 14"
   },
   {
    "Phase": "Siding",
@@ -172,7 +172,7 @@
   },
   {
    "Milestone": "HVAC complete",
-   "Date": "12/11/2026",
+   "Date": "12/18/2026",
    "Status": "Scheduled"
   },
   {
@@ -266,7 +266,7 @@
  "Updates": [
   {
    "Date": "12/10/2026",
-   "Update": "Delmarva (Scott), WHA (Felix and Ash), JF Build and Pocket Jacks met at the warehouse and approved the building's electrical load: 200 amps on the day room side and 200 amps on the Emanuel Dining Facility side. Felix at WHA is the action officer with Delmarva. McHugh Engineering is synchronizing the paperwork and sending the load design plan, which Delmarva needs before its design starts. Delmarva design takes about 2 weeks, then 6 to 8 weeks to schedule, so electrical service is expected around February."
+   "Update": "Delmarva (Scott), WHA (Felix and Ash), JF Build and Pocket Jacks met at the warehouse and approved the building's electrical load: 200 amps on the day room side and 200 amps on the Emanuel Dining Facility side. Felix at WHA is the action officer with Delmarva. McHugh Engineering is synchronizing the paperwork and sending the load design plan, which Delmarva needs before its design starts. Delmarva design takes about 2 weeks, then 6 to 8 weeks to schedule, so electrical service is expected around February. HVAC now starts the week of December 14."
   },
   {
    "Date": "12/2/2026",
