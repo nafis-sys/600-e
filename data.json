@@ -34,7 +34,7 @@
   },
   {
    "Setting": "Status Note",
-   "Value": "Framing and plumbing rough-in are complete. HVAC starts December 7 and siding material arrives December 14. Water service is waiting on City approval of revised plans and a road-cut permit, and the Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. All windows and doors were installed on December 1. Finishing the electrical service is waiting on Delmarva's approval of the building load."
+   "Value": "Framing and plumbing rough-in are complete. HVAC starts December 7 and siding material arrives December 14. Water service is waiting on City approval of revised plans and a road-cut permit, and the Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. All windows and doors were installed on December 1. The building electrical load was approved with Delmarva on December 10; finishing the electrical service now waits on the load design plan from McHugh Engineering, then Delmarva design and scheduling (about February)."
   },
   {
    "Setting": "Overall Progress",
@@ -42,7 +42,7 @@
   },
   {
    "Setting": "Last Updated",
-   "Value": "12/2/2026"
+   "Value": "12/10/2026"
   }
  ],
  "Schedule": [
@@ -100,7 +100,7 @@
    "Start": "",
    "Finish": "",
    "Status": "In progress (60%)",
-   "Notes": "About 60% complete. Finishing the electrical service is waiting on Delmarva approving the building load (WO #20537584)."
+   "Notes": "About 60% complete. Building load approved with Delmarva Dec 10 (WO #20537584). Waiting on McHugh Engineering's load design plan; Delmarva design takes about 2 weeks, then 6 to 8 weeks to schedule (about February)."
   },
   {
    "Phase": "Sprinkler & fire alarm",
@@ -188,11 +188,11 @@
  ],
  "Owner Actions": [
   {
-   "Item": "Delmarva approval of building electrical load (amps)",
-   "Needed From": "Delmarva Power, Scott Smith (engineer)",
+   "Item": "Load design plan to Delmarva (electrical service)",
+   "Needed From": "McHugh Engineering; Felix (WHA) is action officer with Delmarva",
    "Due": "",
-   "Status": "Waiting on approval",
-   "Notes": "Delmarva WO #20537584. Scott Smith is coordinating with Brian Malloy of McHugh Engineering. This holds up finishing the electrical service."
+   "Status": "Waiting on load design plan",
+   "Notes": "Delmarva WO #20537584. Building load approved Dec 10: 200 amps on the day room side and 200 amps on the Emanuel Dining Facility side. McHugh Engineering is synchronizing paperwork and sending the load design plan. Delmarva design takes about 2 weeks, then 6 to 8 weeks to get on their schedule (about February)."
   },
   {
    "Item": "City approval of revised water service plans",
@@ -264,6 +264,10 @@
   }
  ],
  "Updates": [
+  {
+   "Date": "12/10/2026",
+   "Update": "Delmarva, WHA and Generational Electric met and approved the building's electrical load: 200 amps on the day room side and 200 amps on the Emanuel Dining Facility side. Felix at WHA is the action officer with Delmarva. McHugh Engineering is synchronizing the paperwork and sending the load design plan, which Delmarva needs before its design starts. Delmarva design takes about 2 weeks, then 6 to 8 weeks to schedule, so electrical service is expected around February."
+  },
   {
    "Date": "12/2/2026",
    "Update": "The City of Wilmington Water Division returned plan comments on December 1. Architectural Alliance is revising the water service plans and will resubmit them to the City. Once the plans are approved, ProWorks will apply for the road-cut permit (about 2 weeks for City review) and schedule the water service installation. Right now the job is waiting on these approvals."
@@ -361,7 +365,7 @@
    "Role": "Business Analyst"
   },
   {
-   "Name": "Jarrea Garner",
+   "Name": "Jarrea Gardner",
    "Role": "Site Supervisor"
   },
   {
