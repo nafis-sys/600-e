@@ -334,6 +334,22 @@
    "Status": "Paid",
    "Date Paid": "11/17/2026",
    "Amount": ""
+  },
+  {
+   "Invoice": "P4",
+   "Description": "Project management fee",
+   "Sent": "11/30/2026",
+   "Status": "Submitted",
+   "Date Paid": "",
+   "Amount": ""
+  },
+  {
+   "Invoice": "P5",
+   "Description": "Progress billing",
+   "Sent": "12/5/2026",
+   "Status": "Submitted",
+   "Date Paid": "",
+   "Amount": ""
   }
  ],
  "Team": [
