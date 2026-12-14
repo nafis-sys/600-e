@@ -34,7 +34,7 @@
   },
   {
    "Setting": "Status Note",
-   "Value": "Framing and plumbing rough-in are complete, and all windows and doors were installed on December 1. HVAC starts the week of December 14 and is expected to be complete December 23. Siding material arrived on site December 14 and the siding crew has started prep; siding work needs WHA to temporarily move security cameras in the siding area. Allegiant Fire Protection is on site installing the fire alarm, to be complete by Friday, December 18. Water service is waiting on City approval of revised plans and a road-cut permit, which also holds up the sprinkler system. The building electrical load was approved with Delmarva on December 10; finishing the electrical service now waits on the load design plan from McHugh Engineering, then Delmarva design and scheduling (about February). The Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised."
+   "Value": "Framing and plumbing rough-in are complete, and all windows and doors were installed on December 1. HVAC material delivery is expected by December 28 at the latest, and interior install takes about 7 days after delivery, so HVAC should be complete by January 4. Siding material arrived on site December 14 and the siding crew has started prep; siding work needs WHA to temporarily move security cameras in the siding area. Allegiant Fire Protection is on site installing the fire alarm, to be complete by Friday, December 18. Water service is waiting on City approval of revised plans and a road-cut permit, which also holds up the sprinkler system. The building electrical load was approved with Delmarva on December 10; finishing the electrical service now waits on the load design plan from McHugh Engineering, then Delmarva design and scheduling (about February). The Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised."
   },
   {
    "Setting": "Overall Progress",
@@ -83,10 +83,10 @@
   },
   {
    "Phase": "HVAC",
-   "Start": "12/14/2026",
-   "Finish": "12/23/2026",
+   "Start": "12/28/2026",
+   "Finish": "1/4/2027",
    "Status": "Scheduled",
-   "Notes": "Starts the week of Dec 14; completion Dec 23"
+   "Notes": "Material delivery by Dec 28 at the latest (worst case); interior install about 7 days after delivery"
   },
   {
    "Phase": "Siding",
@@ -179,7 +179,7 @@
   },
   {
    "Milestone": "HVAC complete",
-   "Date": "12/23/2026",
+   "Date": "1/4/2027",
    "Status": "Scheduled"
   },
   {
@@ -290,7 +290,7 @@
  "Updates": [
   {
    "Date": "12/14/2026",
-   "Update": "Siding material arrived on site and the siding crew began prepping and building out for the siding. Obstacle: WHA security cameras are in the way of the siding area. The project manager contacted Thomas at WHA to have the cameras temporarily moved while the siding is installed. Waiting on action from WHA. See Site photos. Allegiant Fire Protection is on site installing the fire alarm, and the install should be complete by Friday, December 18."
+   "Update": "Siding material arrived on site and the siding crew began prepping and building out for the siding. Obstacle: WHA security cameras are in the way of the siding area. The project manager contacted Thomas at WHA to have the cameras temporarily moved while the siding is installed. Waiting on action from WHA. See Site photos. Allegiant Fire Protection is on site installing the fire alarm, and the install should be complete by Friday, December 18. HVAC material delivery is now expected by December 28 at the latest, with about 7 days for the interior install after delivery, so HVAC completion moves to January 4."
   },
   {
    "Date": "12/13/2026",
