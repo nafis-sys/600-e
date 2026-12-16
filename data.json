@@ -22,7 +22,7 @@
   },
   {
    "Setting": "Target Date",
-   "Value": "1/29/2027"
+   "Value": "2/19/2027"
   },
   {
    "Setting": "Target Label",
@@ -34,7 +34,7 @@
   },
   {
    "Setting": "Status Note",
-   "Value": "Framing and plumbing rough-in are complete, and all windows and doors were installed on December 1. HVAC material delivery is expected by December 28 at the latest, and interior install takes about 7 days after delivery, so HVAC should be complete by January 4. Siding material arrived on site December 14 and the siding crew has started prep; siding work needs WHA to temporarily move security cameras in the siding area. Allegiant Fire Protection is on site installing the fire alarm, to be complete by Friday, December 18. For water service, the final site walkthrough with ProWorks was completed and the road-cut permit was submitted on December 16. The City's review is in progress. The standard review would point to December 30, but with the holidays we anticipate approval closer to January 14, and ProWorks mobilization in late January (planning estimates, not confirmed). Holidays may affect the City approval timeline; we will keep this page updated and stay in contact with the City. Water service also holds up the sprinkler system. The building electrical load was approved with Delmarva on December 10; finishing the electrical service now waits on the load design plan from McHugh Engineering, then Delmarva design and scheduling (about February). The Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised."
+   "Value": "Framing and plumbing rough-in are complete, and all windows and doors were installed on December 1. HVAC material delivery is expected by December 28 at the latest, and interior install takes about 7 days after delivery, so HVAC should be complete by January 4. Siding material arrived on site December 14 and the siding crew has started prep; siding work needs WHA to temporarily move security cameras in the siding area. Allegiant Fire Protection is on site installing the fire alarm, to be complete by Friday, December 18. For water service, the final site walkthrough with ProWorks was completed and the road-cut permit was submitted on December 16. The City's review is in progress. The standard review would point to December 30, but with the holidays we anticipate approval closer to January 14, and ProWorks mobilization in late January (planning estimates, not confirmed). Holidays may affect the City approval timeline; we will keep this page updated and stay in contact with the City. Water service also holds up the sprinkler system. The building electrical load was approved with Delmarva on December 10; finishing the electrical service now waits on the load design plan from McHugh Engineering, then Delmarva design and scheduling (about February). The Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. Project completion is now expected February 19, 2027; holidays and weather could still affect the timeline."
   },
   {
    "Setting": "Overall Progress",
@@ -139,10 +139,10 @@
   },
   {
    "Phase": "Inspections & punch list",
-   "Start": "1/18/2027",
-   "Finish": "1/29/2027",
+   "Start": "2/8/2027",
+   "Finish": "2/19/2027",
    "Status": "Scheduled",
-   "Notes": ""
+   "Notes": "After water service, sprinkler and electrical service are complete"
   }
  ],
  "Milestones": [
@@ -228,7 +228,7 @@
   },
   {
    "Milestone": "Project completion",
-   "Date": "1/29/2027",
+   "Date": "2/19/2027",
    "Status": "Scheduled"
   }
  ],
@@ -322,6 +322,10 @@
   }
  ],
  "Updates": [
+  {
+   "Date": "12/16/2026",
+   "Update": "Project completion is now expected February 19, 2027. This allows for the water service (City permit approval anticipated around January 14, then ProWorks mobilization in late January), the sprinkler system that follows it, and the electrical service from Delmarva (about February). Holidays and weather could still affect the timeline, and we will keep this page updated."
+  },
   {
    "Date": "12/16/2026",
    "Update": "ProWorks completed the final site walkthrough and submitted the road-cut permit to the City on December 16. The City's revised plan approval was already in hand. The standard City review is about two weeks, which points to December 30, but with the holiday season we anticipate approval closer to January 14. ProWorks mobilization is expected in late January, followed by the underground fire service, domestic water service and asphalt restoration. The sprinkler system follows water service. Holidays may affect the City approval timeline; we will keep this page updated and stay in contact with the City. These dates are planning estimates, not confirmed commitments, and weather could also extend them."
