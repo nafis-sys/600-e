@@ -165,7 +165,7 @@
   {
    "Milestone": "Water service plans approved by City",
    "Date": "",
-   "Status": "Waiting on approval"
+   "Status": "Complete"
   },
   {
    "Milestone": "Window and door openings framed out",
@@ -222,8 +222,8 @@
    "Item": "City approval of revised water service plans",
    "Needed From": "City of Wilmington Water Division",
    "Due": "",
-   "Status": "Waiting on approval",
-   "Notes": "Architectural Alliance is revising the plans per the City's Dec 1 comments (curb stop moves from the 4-inch fire line to the 1 1/2-inch domestic line) and will resubmit. This also holds up the sprinkler system."
+   "Status": "Approved",
+   "Notes": "Revised water service plans were approved by the City. The road-cut permit was submitted 12/16/2026. Water service still holds up the sprinkler system."
   },
   {
    "Item": "Road Cut permit (RCMP)",
