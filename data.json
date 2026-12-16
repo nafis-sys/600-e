@@ -98,9 +98,9 @@
   {
    "Phase": "Electrical rough-in",
    "Start": "",
-   "Finish": "",
-   "Status": "In progress (60%)",
-   "Notes": "About 60% complete. Building load approved with Delmarva Dec 10 (WO #20537584). Waiting on McHugh Engineering's load design plan; Delmarva design takes about 2 weeks, then 6 to 8 weeks to schedule (about February). Wall rough wire inspection approved 12/16/2026 (Bay Area Inspection Agency)."
+   "Finish": "12/16/2026",
+   "Status": "Complete",
+   "Notes": "Electrical rough-in complete and inspected 12/16/2026 (Bay Area Inspection Agency). Finishing the electrical service is waiting on Delmarva (WO #20537584)."
   },
   {
    "Phase": "Fire alarm",
@@ -178,7 +178,7 @@
    "Status": "Complete"
   },
   {
-   "Milestone": "Electrical rough wire (walls) inspection approved",
+   "Milestone": "Electrical rough-in complete and inspected",
    "Date": "12/16/2026",
    "Status": "Complete"
   },
@@ -295,7 +295,7 @@
  "Updates": [
   {
    "Date": "12/16/2026",
-   "Update": "The electrical rough wire inspection for the walls was approved by Bay Area Inspection Agency."
+   "Update": "Electrical rough-in is complete and inspected. Bay Area Inspection Agency approved the inspection on December 16."
   },
   {
    "Date": "12/14/2026",
