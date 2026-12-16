@@ -117,11 +117,25 @@
    "Notes": "Waiting on water service approval"
   },
   {
-   "Phase": "Close-in & finishes",
-   "Start": "12/14/2026",
+   "Phase": "Sheetrock finishing",
+   "Start": "1/4/2027",
+   "Finish": "1/8/2027",
+   "Status": "Scheduled",
+   "Notes": "After HVAC install (complete by Jan 4). Proposed dates; to be confirmed"
+  },
+  {
+   "Phase": "Painting",
+   "Start": "1/11/2027",
+   "Finish": "1/13/2027",
+   "Status": "Scheduled",
+   "Notes": "After sheetrock finishing. Proposed dates; to be confirmed"
+  },
+  {
+   "Phase": "Flooring",
+   "Start": "1/13/2027",
    "Finish": "1/15/2027",
    "Status": "Scheduled",
-   "Notes": "After HVAC rough-in"
+   "Notes": "After painting. Proposed dates; to be confirmed"
   },
   {
    "Phase": "Inspections & punch list",
@@ -185,6 +199,21 @@
   {
    "Milestone": "HVAC complete",
    "Date": "1/4/2027",
+   "Status": "Scheduled"
+  },
+  {
+   "Milestone": "Sheetrock finishing complete",
+   "Date": "1/8/2027",
+   "Status": "Scheduled"
+  },
+  {
+   "Milestone": "Painting complete",
+   "Date": "1/13/2027",
+   "Status": "Scheduled"
+  },
+  {
+   "Milestone": "Flooring complete",
+   "Date": "1/15/2027",
    "Status": "Scheduled"
   },
   {
