@@ -34,7 +34,7 @@
   },
   {
    "Setting": "Status Note",
-   "Value": "Framing and plumbing rough-in are complete, and all windows and doors were installed on December 1. HVAC material delivery is expected by December 28 at the latest, and interior install takes about 7 days after delivery, so HVAC should be complete by January 4. Siding material arrived on site December 14 and the siding crew has started prep; siding work needs WHA to temporarily move security cameras in the siding area. Allegiant Fire Protection is on site installing the fire alarm, to be complete by Friday, December 18. For water service, the final site walkthrough with ProWorks was completed and the road-cut permit was submitted on December 16. The City's review is in progress. The standard review would point to December 30, but with the holidays we anticipate approval closer to January 14, and ProWorks mobilization in late January (planning estimates, not confirmed). Holidays may affect the City approval timeline; we will keep this page updated and stay in contact with the City. Water service also holds up the sprinkler system. The building electrical load was approved with Delmarva on December 10; finishing the electrical service now waits on the load design plan from McHugh Engineering, then Delmarva design and scheduling (about February). The Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. Project completion is now expected February 19, 2027; holidays and weather could still affect the timeline."
+   "Value": "Framing and plumbing rough-in are complete, and all windows and doors were installed on December 1. HVAC material delivery is expected by December 28 at the latest, and interior install takes about 7 days after delivery, so HVAC should be complete by January 4. Siding material arrived on site December 14 and the siding crew has started prep; siding work needs WHA to temporarily move security cameras in the siding area. Allegiant Fire Protection is on site installing the fire alarm, to be complete by Friday, December 18. For water service, the final site walkthrough with ProWorks was completed and the road-cut permit was submitted on December 16. The City's review is in progress. The standard review would point to December 30, but with the holidays we anticipate approval closer to January 14, and ProWorks mobilization in late January (planning estimates, not confirmed). Holidays may affect the City approval timeline; we will keep this page updated and stay in contact with the City. Water service also holds up the sprinkler system. The building electrical load was approved with Delmarva on December 10; on December 17 McHugh Engineering submitted two service applications to Delmarva (400 A for the Emanuel Dining Facility side and 200 A for the day room side); Delmarva design takes about 2 weeks, then 6 to 8 weeks to schedule (about February). The Mayor's Office has not committed to a kitchen equipment date, so completion dates have been revised. Project completion is now expected February 19, 2027; holidays and weather could still affect the timeline."
   },
   {
    "Setting": "Overall Progress",
@@ -42,7 +42,7 @@
   },
   {
    "Setting": "Last Updated",
-   "Value": "12/16/2026"
+   "Value": "12/17/2026"
   }
  ],
  "Schedule": [
@@ -100,7 +100,7 @@
    "Start": "",
    "Finish": "12/16/2026",
    "Status": "Complete",
-   "Notes": "Electrical rough-in complete and inspected 12/16/2026 (Bay Area Inspection Agency). Finishing the electrical service is waiting on Delmarva (WO #20537584)."
+   "Notes": "Electrical rough-in complete and inspected 12/16/2026 (Bay Area Inspection Agency). Electrical service: 400 A + 200 A applications submitted to Delmarva Dec 17; service expected about February."
   },
   {
    "Phase": "Fire alarm",
@@ -241,11 +241,11 @@
    "Notes": "The cameras are in the way of the siding install. JF Build's project manager asked WHA on Dec 14 to move them temporarily while the siding goes up."
   },
   {
-   "Item": "Load design plan to Delmarva (electrical service)",
-   "Needed From": "McHugh Engineering; Felix (WHA) is action officer with Delmarva",
+   "Item": "Delmarva electrical service design and scheduling",
+   "Needed From": "Delmarva Power; Felix (WHA) is action officer with Delmarva",
    "Due": "",
-   "Status": "Waiting on load design plan",
-   "Notes": "Delmarva WO #20537584. Building load approved at the Dec 10 meeting: 200 amps on the day room side and 200 amps on the Emanuel Dining Facility side. Waiting on Felix (WHA) to coordinate with Delmarva since Dec 10. McHugh Engineering is synchronizing paperwork and sending the load design plan. Delmarva design takes about 2 weeks, then 6 to 8 weeks to get on their schedule (about February)."
+   "Status": "Applications submitted",
+   "Notes": "Delmarva WO #20537584. On Dec 17 McHugh Engineering submitted two applications to Delmarva: one 400 A service for the Emanuel Dining Facility side (dining and commercial kitchen) and one 200 A service for the day room side. Delmarva design takes about 2 weeks, then 6 to 8 weeks to schedule, which puts service in February. Waiting on Felix (WHA) to coordinate with Delmarva since Dec 10."
   },
   {
    "Item": "City approval of revised water service plans",
@@ -317,6 +317,10 @@
   }
  ],
  "Updates": [
+  {
+   "Date": "12/17/2026",
+   "Update": "McHugh Engineering submitted two applications to Delmarva: one 400 A service for the Emanuel Dining Facility side (dining and commercial kitchen) and one 200 A service for the day room side. Delmarva design takes about 2 weeks, then 6 to 8 weeks to schedule, which puts the electrical service in February. Felix at WHA is the action officer for Delmarva."
+  },
   {
    "Date": "12/16/2026",
    "Update": "Project completion is now expected February 19, 2027. This allows for the water service (City permit approval anticipated around January 14, then ProWorks mobilization in late January), the sprinkler system that follows it, and the electrical service from Delmarva (about February). Holidays and weather could still affect the timeline, and we will keep this page updated."
